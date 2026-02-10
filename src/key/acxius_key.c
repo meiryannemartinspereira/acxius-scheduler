@@ -4,5 +4,5 @@
 
 void sendKey(SchedulerData *d){
   updateSend(d);
-  printf("AcxiusKey: Send key...");
+  printf("Key: Send...");
 }

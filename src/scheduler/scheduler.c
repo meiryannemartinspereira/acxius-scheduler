@@ -6,7 +6,7 @@
 #include "scheduler.h"
 
 void beginScheduler(SchedulerData *d){
-  strcpy(d-> msg, "Meiryanne");
+  strcpy(d-> msg, "msg");
 
   updateDate(d);
 
